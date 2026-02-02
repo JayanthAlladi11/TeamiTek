@@ -1,0 +1,18 @@
+public class HelloJava {
+
+    public static void main(String[] args) {
+        System.out.println("Hello, Java!");
+
+        int sum = add(8, 3);
+        System.out.println("Sum: " + sum);
+
+        for (int i = 3; i <= 6; i++) {
+            System.out.println("Count: " + i);
+        }
+    }
+
+    // Simple method
+    public static int add(int a, int b) {
+        return a + b;
+    }
+}
